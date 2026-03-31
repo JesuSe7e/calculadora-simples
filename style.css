@@ -1,0 +1,13 @@
+body {
+    font: normal 18px Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+#buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    width: 250px;
+    height: 250px;
+    margin-top: 10px;
+}
